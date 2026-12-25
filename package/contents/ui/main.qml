@@ -401,6 +401,7 @@ PlasmoidItem {
     // ------------------------------------------------------ presentation --
     Plasmoid.icon: "preferences-system-time"
     Plasmoid.backgroundHints: PlasmaCore.Types.DefaultBackground | PlasmaCore.Types.ConfigurableBackground
+    toolTipTextFormat: Text.PlainText
     toolTipMainText: Qt.locale().toString(now, "dddd, d MMMM yyyy")
     readonly property var todayBirthdays: eventsOn(todayKey).filter(function (e) { return e.birthday; })
     toolTipSubText: {

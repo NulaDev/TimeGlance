@@ -7,7 +7,7 @@
         "Id": "org.timeglance.clock",
         "License": "GPL-2.0-or-later",
         "Name": "TimeGlance",
-        "Version": "1.2.2",
+        "Version": "1.2.3",
         "Website": "https://github.com/NulaDev/TimeGlance"
     },
     "KPackageStructure": "Plasma/Applet",

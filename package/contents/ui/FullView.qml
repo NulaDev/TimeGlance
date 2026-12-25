@@ -258,6 +258,7 @@ Item {
                                             anchors.verticalCenter: parent.verticalCenter
                                         }
                                         PlasmaComponents.Label {
+                                            textFormat: Text.PlainText
                                             text: modelData.title + (modelData.age ? " · " + modelData.age : "")
                                             font.pointSize: Kirigami.Theme.smallFont.pointSize
                                             anchors.verticalCenter: parent.verticalCenter
@@ -324,6 +325,7 @@ Item {
                     }
                     PlasmaComponents.Label {
                         Layout.fillWidth: true
+                        textFormat: Text.PlainText
                         text: nextCard.e ? nextCard.e.title : ""
                         font.weight: Font.DemiBold
                         font.pointSize: Kirigami.Theme.defaultFont.pointSize * 1.1
@@ -331,6 +333,7 @@ Item {
                     }
                     PlasmaComponents.Label {
                         Layout.fillWidth: true
+                        textFormat: Text.PlainText
                         text: !nextCard.e ? "" : full.eventTimeText(nextCard.e, nextCard.e.start) +
                               (nextCard.e.location ? "  ·  " + nextCard.e.location : "")
                         opacity: 0.75
@@ -546,12 +549,14 @@ Item {
                                 spacing: 0
                                 PlasmaComponents.Label {
                                     Layout.fillWidth: true
+                                    textFormat: Text.PlainText
                                     text: row.e ? row.e.title : ""
                                     font.weight: row.running || (row.e && row.e.birthday) ? Font.DemiBold : Font.Normal
                                     elide: Text.ElideRight
                                 }
                                 PlasmaComponents.Label {
                                     Layout.fillWidth: true
+                                    textFormat: Text.PlainText
                                     text: !row.e ? "" : full.eventTimeText(row.e, row.modelData.day)
                                           + (row.e.location ? "  ·  " + row.e.location : "")
                                           + ((full.app.calendars.length > 1 || row.e.local) && !row.e.birthday ? "  ·  " + row.e.calendar : "")

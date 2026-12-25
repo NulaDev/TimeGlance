@@ -365,7 +365,8 @@ ColumnLayout {
                                                    : (e.allDay ? "• " : "• " + grid.app.formatShortTime(e.start) + "  ") + e.title);
                                     }
                                     if (dayEvents.length > 6) lines.push(i18n("…and %1 more", dayEvents.length - 6));
-                                    return lines.join("\n");
+                                    // Titles come from the internet: never let the tooltip read them as HTML
+                                    return lines.join("\n").replace(/</g, "‹");
                                 }
                             }
                         }
