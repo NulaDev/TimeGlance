@@ -2,6 +2,8 @@
 
 A clock for the KDE Plasma 6 panel, with a month calendar and an agenda from your iCal calendars, such as Google Calendar.
 
+<img src="screenshots/TimeGlance.png" alt="TimeGlance screenshot" width="700">
+
 ## Features
 
 - Clock and date in the panel, on one or two lines, with an optional custom date format
