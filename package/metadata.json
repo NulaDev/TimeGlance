@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [ { "Name": "NulaDev" } ],
+        "Category": "Date and Time",
+        "Description": "Clock with month calendar and agenda from Google Calendar (iCal) feeds",
+        "Icon": "preferences-system-time",
+        "Id": "org.timeglance.clock",
+        "License": "GPL-2.0-or-later",
+        "Name": "TimeGlance",
+        "Version": "1.2.2",
+        "Website": "https://github.com/NulaDev/TimeGlance"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
